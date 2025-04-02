@@ -1,15 +1,15 @@
-# 🚀 Project Overview
+# Project Overview
 
 Grit Message is an interactive message board that enables users to share messages, engage with content, and enjoy a customizable user experience.
 
-## 🌐 Purpose
+## Purpose
 
 - Share thoughts and ideas in a visual format
 - Engage in discussions with likes/dislikes
 - Highlight important content through pinning
 - Customize user experience with themes
 
-## 💻 Technologies Used
+## Technologies Used
 
 - **Frontend**: Vanilla JavaScript (ES6+), HTML5, CSS3
 - **Backend**: Firebase Realtime Database
@@ -17,7 +17,7 @@ Grit Message is an interactive message board that enables users to share message
 - **Icons**: FontAwesome
 - **CSS Features**: Custom properties for theming
 
-## 👥 Contributors
+## Contributors
 
 - **[Thea](https://github.com/thealindsjo)** - Project infrastructure & UI styling
 - **[Linn](https://github.com/munchkin870411)** - Search functionality & UI styling
