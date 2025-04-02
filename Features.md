@@ -3,11 +3,10 @@
 ## 👍👎 Interactive Engagement
 
 - Like/dislike messages with visual feedback
-- Animation when loading message
-- **Credit**: Matti
+- **Credit**: [Matti](https://github.com/mattiwalli)
 
 - Animated color flashes when interacting
-- **Credit**: Hampus
+- **Credit**: [Hampus](https://github.com/Hampeeeeeee)
 
 ## 📌 Message Management
 
@@ -15,23 +14,26 @@
 - Unpin messages to return them to original position
 - **Credit**: Leon
 
+- Animation when loading message
+- **Credit**: [Matti](https://github.com/mattiwalli)
+
+- Shake animation when removing messages
+- **Credit**: Ida
+
 ## 🔍 Search Functionality
 
 - Real-time search filtering across usernames and message content
 - Results update as you type
-- **Credit**: Linn
+- **Credit**: [Linn](https://github.com/munchkin870411)
 
 ## 🚫 Content Moderation
 
 - Ban problematic users
 - Banned users cannot post new messages
-- **Credit**: Kimiya
+- **Credit**: [Kim](https://github.com/Kimiya777)
 
 - Profanity filter for appropriate content
-- **Credit**: Alrik
+- **Credit**: [Alrik](https://github.com/Timearchitect)
 
 - Remove button that removes messages from database
-- **Credit**: Thea
-
-- Shake animation when removing messages
-- **Credit**: Ida
+- **Credit**: [Thea](https://github.com/thealindsjo)
