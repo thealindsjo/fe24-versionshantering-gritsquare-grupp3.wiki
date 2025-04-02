@@ -18,7 +18,7 @@
 - **Credit**: [Matti](https://github.com/mattiwalli)
 
 - Shake animation when removing messages
-- **Credit**: Ida
+- **Credit**: [Ida](https://github.com/MetalMuffin)
 
 ## 🔍 Search Functionality
 
