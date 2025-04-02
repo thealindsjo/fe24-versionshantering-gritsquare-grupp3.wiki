@@ -28,4 +28,4 @@ Grit Message is an interactive message board that enables users to share message
 - **[Leon](https://github.com/leondenengelsen)** - 1 feature
 - **[Alrik](https://github.com/Timearchitect)** - 1 feature
 - **[Hampus](https://github.com/Hampeeeeeee)** - 1 feature
-- **Ida** - 1 feature
+- **[Ida](https://github.com/MetalMuffin)** - 1 feature
