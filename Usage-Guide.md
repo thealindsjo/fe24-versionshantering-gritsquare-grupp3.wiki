@@ -1,6 +1,6 @@
-# 📚 Usage Guide
+# Usage Guide
 
-## ✏️ Posting a Message
+## Posting a Message
 
 1. Navigate to the home page (index.html)
 2. Enter your name in the "Namn" field
@@ -9,7 +9,7 @@
 
 Note: Messages containing profanity will be blocked by the filter.
 
-## 💖 Interacting with Messages
+## Interacting with Messages
 
 ### Liking/Disliking
 - Click the heart icon (❤️) to like a message
@@ -24,19 +24,19 @@ Note: Messages containing profanity will be blocked by the filter.
 - Click the trash icon (🗑️) to delete a message
 - This action cannot be undone
 
-## 🔍 Searching Messages
+## Searching Messages
 
 1. Type in the search box at the top of the message board
 2. Messages will be filtered in real-time as you type
 3. Both username and message content are searched
 4. Clear the search box to show all messages again
 
-## 🌗 Changing Theme
+## Changing Theme
 
-- Click the moon/sun icon in the navigation bar to toggle between dark and light mode
+- Click the moon/sun (🌙/☀️) icon in the navigation bar to toggle between dark and light mode
 - Your preference is saved and will be remembered when you return to the site
 
-## 🚫 Moderation Features
+## Moderation Features
 
 ### Banning Users
 1. Click the ellipsis icon (⋮) on a message
