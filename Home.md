@@ -17,4 +17,5 @@ Welcome to the Grit Message wiki - your guide to our interactive message board a
 - **Sylvester** -
 
 
+## Skiss/Mock up
 ![Skiss](https://github.com/thealindsjo/fe24-versionshantering-gritsquare-grupp3/blob/main/img/Skiss/mockup.jpeg)
