@@ -1,15 +1,15 @@
-# 🌟 Grit Message Wiki
+# Grit Message Wiki
 
 Welcome to the Grit Message wiki - your guide to our interactive message board application!
 
-## 📚 Navigation
+## Navigation
 
 - [Project Overview](Project-Overview)
 - [Usage Guide](Usage-Guide)
 - [Features](Features)
 - [Architecture](Architecture)
 
-## 👥 Team
+## Team
 
 - **[Thea](https://github.com/thealindsjo)** - Lead Developer
 - **[Linn](https://github.com/munchkin870411)** - Search Functionality & UI Features
