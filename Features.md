@@ -12,7 +12,7 @@
 
 - Pin important messages to the top
 - Unpin messages to return them to original position
-- **Credit**: Leon
+- **Credit**: [Leon](https://github.com/leondenengelsen)
 
 - Animation when loading message
 - **Credit**: [Matti](https://github.com/mattiwalli)
