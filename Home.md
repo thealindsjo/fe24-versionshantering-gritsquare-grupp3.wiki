@@ -11,10 +11,10 @@ Welcome to the Grit Message wiki - your guide to our interactive message board a
 
 ## 👥 Team
 
-- **Thea** - Lead Developer
-- **Linn** - Search Functionality & UI Features
-- **Kim** - Message Board & User Experience
-- **Sylvester** -
+- **[Thea](https://github.com/thealindsjo)** - Lead Developer
+- **[Linn](https://github.com/munchkin870411)** - Search Functionality & UI Features
+- **[Kim](https://github.com/Kimiya777)** - Message Board & User Experience
+- **[Sylvester](https://github.com/SlyBiggie)** -
 
 
 ## Skiss/Mock up
