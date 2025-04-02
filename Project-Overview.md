@@ -19,13 +19,13 @@ Grit Message is an interactive message board that enables users to share message
 
 ## 👥 Contributors
 
-- **Thea** - Project infrastructure & UI styling
-- **Linn** - Search functionality & UI styling
-- **Kim** - Firebase integration & animations
-- **Sylvester** - Html content
+- **[Thea](https://github.com/thealindsjo)** - Project infrastructure & UI styling
+- **[Linn](https://github.com/munchkin870411)** - Search functionality & UI styling
+- **[Kim](https://github.com/Kimiya777)** - Firebase integration & animations
+- **[Sylvester](https://github.com/SlyBiggie)** - Html content
 
-- **Matti** - 2 features
-- **Leon** - 1 feature
-- **Alrik** - 1 feature
-- **Hampus** - 1 feature
+- **[Matti](https://github.com/mattiwalli)** - 2 features
+- **[Leon](https://github.com/leondenengelsen)** - 1 feature
+- **[Alrik](https://github.com/Timearchitect)** - 1 feature
+- **[Hampus](https://github.com/Hampeeeeeee)** - 1 feature
 - **Ida** - 1 feature
