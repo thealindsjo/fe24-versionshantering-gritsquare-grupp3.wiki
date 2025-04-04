@@ -14,6 +14,9 @@
 - Shake animation when removing messages
 - **Credit**: [Ida](https://github.com/MetalMuffin)
 
+- Log in when using the webbsite
+- **Credit**:  
+
 ## Message Management
 
 - Pin important messages to the top
