@@ -1,5 +1,10 @@
 # Usage Guide
 
+##Log in
+1. Choose a username or email
+2. Choose a strong password
+3. Click on "Log in"
+
 ## Posting a Message
 
 1. Navigate to the home page (index.html)
