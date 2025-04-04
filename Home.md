@@ -1,6 +1,7 @@
 # Grit Message Wiki
 
 Welcome to the Grit Message wiki - your guide to our interactive message board application!
+Check out our [site](https://thealindsjo.github.io/fe24-versionshantering-gritsquare-grupp3/)
 
 ## Navigation
 
@@ -14,7 +15,7 @@ Welcome to the Grit Message wiki - your guide to our interactive message board a
 - **[Thea](https://github.com/thealindsjo)** - Lead Developer
 - **[Linn](https://github.com/munchkin870411)** - Search Functionality & UI Features
 - **[Kim](https://github.com/Kimiya777)** - Message Board & User Experience
-- **[Sylvester](https://github.com/SlyBiggie)** -
+- **[Sylvester](https://github.com/SlyBiggie)** - Log in
 
 
 ## Skiss/Mock up
