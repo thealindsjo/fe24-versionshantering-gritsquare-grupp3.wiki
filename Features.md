@@ -15,7 +15,7 @@
 - **Credit**: [Ida](https://github.com/MetalMuffin)
 
 - Log in when using the webbsite
-- **Credit**:  
+- **Credit**: [Sylvester](https://github.com/SlyBiggie)
 
 ## Message Management
 
