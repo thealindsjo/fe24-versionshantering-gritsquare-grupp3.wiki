@@ -13,9 +13,9 @@ Welcome to the Grit Message wiki - your guide to our interactive message board a
 
 ## Team
 
-- **[Thea](https://github.com/thealindsjo)** - Lead Developer
-- **[Linn](https://github.com/munchkin870411)** - Search Functionality & UI Features
-- **[Kim](https://github.com/Kimiya777)** - Message Board & User Experience
+- **[Thea](https://github.com/thealindsjo)** - Lead Developer & In Charge Of Styling
+- **[Linn](https://github.com/munchkin870411)** - Search Functionality & Dark&Light Mode
+- **[Kim](https://github.com/Kimiya777)** - Message Board
 - **[Sylvester](https://github.com/SlyBiggie)** - Log in
 
 
