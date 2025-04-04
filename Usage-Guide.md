@@ -1,6 +1,6 @@
 # Usage Guide
 
-##Log in
+## Log in
 1. Choose a username or email
 2. Choose a strong password
 3. Click on "Log in"
