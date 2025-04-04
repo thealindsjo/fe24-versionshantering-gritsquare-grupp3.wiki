@@ -2,7 +2,7 @@
 
 Welcome to the Grit Message wiki - your guide to our interactive message board application!
 <br></br>
-[Check out our site](https://thealindsjo.github.io/fe24-versionshantering-gritsquare-grupp3/)
+[Check out our site!](https://thealindsjo.github.io/fe24-versionshantering-gritsquare-grupp3/)
 
 ## Navigation
 
